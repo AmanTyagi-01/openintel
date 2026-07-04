@@ -1,0 +1,17 @@
+export const hotspots = [
+  { id: 'h1', name: 'Taiwan Strait', lat: 24.0, lon: 119.5, severity: 'elevated', description: 'Increased military drills and air defense zone incursions', lastUpdated: '1 hr ago' },
+  { id: 'h2', name: 'South China Sea - Spratly', lat: 10.0, lon: 114.0, severity: 'elevated', description: 'Maritime disputes and island militarization', lastUpdated: '3 hr ago' },
+  { id: 'h3', name: 'Strait of Hormuz', lat: 26.5, lon: 56.3, severity: 'high', description: 'Critical oil chokepoint with naval activity', lastUpdated: '30 min ago' },
+  { id: 'h4', name: 'Bab el-Mandeb', lat: 12.6, lon: 43.3, severity: 'high', description: 'Attacks on commercial shipping routes', lastUpdated: '45 min ago' },
+  { id: 'h5', name: 'Korean DMZ', lat: 37.95, lon: 127.0, severity: 'monitoring', description: 'Heightened posturing and missile preparations', lastUpdated: '6 hr ago' },
+  { id: 'h6', name: 'Kaliningrad Corridor', lat: 54.7, lon: 20.5, severity: 'monitoring', description: 'Baltic security tensions and NATO buildup', lastUpdated: '12 hr ago' },
+  { id: 'h7', name: 'Arctic - Northern Sea Route', lat: 72.0, lon: 60.0, severity: 'monitoring', description: 'Military expansion and resource competition', lastUpdated: '1 day ago' },
+  { id: 'h8', name: 'Suez Canal', lat: 30.5, lon: 32.3, severity: 'monitoring', description: 'Trade route disruption risk', lastUpdated: '4 hr ago' },
+  { id: 'h9', name: 'Red Sea Shipping Lane', lat: 18.0, lon: 41.0, severity: 'high', description: 'Commercial vessel attacks disrupting global trade', lastUpdated: '1 hr ago' },
+  { id: 'h10', name: 'Moldova - Transnistria', lat: 47.0, lon: 29.5, severity: 'monitoring', description: 'Frozen conflict with military presence', lastUpdated: '2 day ago' },
+  { id: 'h11', name: 'Golan Heights', lat: 33.0, lon: 35.8, severity: 'elevated', description: 'Border tensions and military buildup', lastUpdated: '2 hr ago' },
+  { id: 'h12', name: 'Niger - Sahel Corridor', lat: 14.0, lon: 5.0, severity: 'elevated', description: 'Military tensions and foreign troop movements', lastUpdated: '8 hr ago' },
+  { id: 'h13', name: 'Philippines - West Philippine Sea', lat: 15.0, lon: 117.0, severity: 'elevated', description: 'Maritime confrontations at contested shoals', lastUpdated: '5 hr ago' },
+  { id: 'h14', name: 'Venezuela - Guyana Border', lat: 7.0, lon: -60.0, severity: 'monitoring', description: 'Territorial dispute over Essequibo', lastUpdated: '3 day ago' },
+  { id: 'h15', name: 'Iran - Isfahan', lat: 32.65, lon: 51.68, severity: 'high', description: 'Military installations and strategic assets', lastUpdated: '2 hr ago' },
+];
